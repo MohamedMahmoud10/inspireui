@@ -46,7 +46,7 @@ class SwitchWidgetState extends State<SwitchWidget> {
       contentPadding: const EdgeInsets.all(0),
       trailing: CupertinoSwitch(
         value: _isChecked,
-        activeTrackColor: Theme.of(context).primaryColor,
+        trackColor: Theme.of(context).primaryColor,
         onChanged: (bool value) {
           setState(() {
             _isChecked = value;
